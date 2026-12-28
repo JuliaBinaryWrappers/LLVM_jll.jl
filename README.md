@@ -1,4 +1,4 @@
-# `LLVM_jll.jl` (v18.1.7+6)
+# `LLVM_jll.jl` (v18.1.7+7)
 
 [![deps](https://juliahub.com/docs/LLVM_jll/deps.svg)](https://juliahub.com/ui/Packages/General/LLVM_jll/)
 
